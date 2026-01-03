@@ -1,0 +1,125 @@
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url(img/Background-home.png);
+  background-position: cover;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.main1 {
+  background-color: white;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+.main {
+  margin-top: 650px;
+  border-radius: 10px;
+  background-color: white;
+  width: 400px;
+  height: 460px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 45px rgba(0, 0, 0, 0.2);
+  font-family: sans-serif;
+  z-index: 10;
+  position: absolute;
+}
+input {
+  border: 2px solid rgba(0, 0, 0, 0.5);
+  background-color: #fffffffd;
+  height: 38px;
+  width: 300px;
+  margin: 20px;
+  border-radius: 10px;
+  caret-color: RED;
+}
+input::placeholder {
+  padding: 10px;
+}
+
+input::first-letter {
+  padding: 10px;
+}
+.Log {
+  width: 150px;
+  height: 40px;
+  border: none;
+  background: red;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+}
+.Log:hover {
+  background: #fd052f;
+}
+p {
+  color: black;
+  margin-bottom: 38px;
+}
+button {
+  width: 200px;
+  height: 40px;
+  border: none;
+  color: white;
+  background: red;
+  border-radius: 30px;
+  cursor: pointer;
+}
+button:hover {
+  background: #fd052f;
+}
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(241, 235, 235, 0.3);
+  z-index: 1;
+  backdrop-filter: blur(1px);
+}
+.main {
+  text-align: center;
+}
+.main a {
+  text-decoration: none;
+  font-size: 16px;
+}
+.main a:hover {
+  /* border-bottom: 1px solid gray; */
+  transition: 1s;
+}
+.aaa:hover{
+border-bottom: 1px solid red;
+color: red;
+}
+.submit {
+  color: rgb(48, 23, 23);
+  background: rgb(241, 241, 241);
+  margin-top: -40px;
+  height: 38px;
+  width: 300px;
+  border: 2px solid rgba(0, 0, 0, 0.5);
+}
+.submit:hover {
+  background-color: #fd052f;
+  color: rgb(241, 241, 241);
+}
+.text{
+    display: flex;
+}
+.text .a-tag {
+        margin-top: 29px;
+        float: left;
+}
+.text .checkbox{
+  margin-left: 40px;
+}
+.text .a-forget{
+  float: right;
+  margin-top: 29px;
+  margin-left: 40px;
+}
+.hr{
+  margin-top: 10px;
+}
